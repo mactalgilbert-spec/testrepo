@@ -1,0 +1,76 @@
+@font-face {
+    font-family: 'Bebas Neue';
+    src: url('../fonts/BebasNeueRegular/BebasNeueRegular.ttf') format('truetype'); /* Adjust the path and file format accordingly */
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face{
+    font-family: 'Century Gothic';
+    src: url('../fonts/CenturyGothic/SansSerifFLF-Demibold.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.image-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 1000vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.text-overlay{
+    position: absolute;
+    left: 20%; /* Adjust as needed */
+    top: 41%;
+    transform: translateY(-50%);
+    color: white;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.text-overlay h1{
+    font-size: 12em;
+    margin-bottom: -120px;
+}
+
+.text-overlay p{
+    font-size: 12em;
+    color: #a6ff00;
+    left: 8%;
+    position: absolute;
+}
+
+.vertical-bar {
+    position: absolute;
+    left: 18%;
+    height: 40%; 
+    width: 20px;
+    background:linear-gradient(to bottom, #00f0ff, #a6ff00) ; 
+    transform: translateX(-50%);
+    transform: translateY(15%);
+}
+
+.text-opposite {
+    font-family: 'Century Gothic', sans-serif;
+    position: absolute;
+    right: 22%; /* Adjust as needed */
+    top: 60%;
+    transform: translateY(-50%);
+    color: white;
+}
+
+.text-opposite p{
+    font-size: 1.2em;
+}
+
+.truetone{
+    color: #9efe0b;
+}
+
+

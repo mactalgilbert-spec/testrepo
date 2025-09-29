@@ -1,0 +1,16 @@
+#profileModal .modal-content{
+    background-image: url('../../view/img/profilebg.svg');
+    color: #FFFFFF;
+}
+
+#profileModal .list-group{
+    border-radius: 20px;
+}
+
+#profileModal .list-group-item{
+    background-color: #035E87;
+}
+
+#profileModal .stretched-link{
+    color: #FFFFFF;
+}

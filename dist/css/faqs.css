@@ -1,0 +1,65 @@
+@font-face{
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat/Montserrat-Regular.otf') format('opentype'); /* Adjust the path and file format accordingly */
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'MontserratBold';
+    src: url('../fonts/Montserrat/Montserrat-Bold.otf');
+    font-weight: 700;
+    font-style: normal;
+}
+
+.image-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200vh; /* Adjusted the height to fit the viewport */
+}
+
+.text-overlay{
+    position: absolute;
+    left: 7%; /* Adjust as needed */
+    top: 15%;
+    transform: translateY(-50%);
+    color: white;
+    font-family: 'Montserrat';
+}
+
+.text-overlay h1{
+    font-family: 'MontserratBold';
+    font-size: 2.5em;
+}
+
+.highlight{
+    color: #9efe0b;
+}
+
+.text-box {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    font-family: 'Montserrat'; /* Apply the custom font */
+    text-align: left; /* Center align text */
+    width: 175%;
+    transition: background-color 0.3s ease; /* Add transition for smooth hover effect */
+}
+
+.text-box:hover {
+    background-color: rgba(0, 0, 0, 0.7); /* Change background color on hover */
+}
+
+.text-box h3{
+    font-family: 'MontserratBold';
+    font-size: 1.2em;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
