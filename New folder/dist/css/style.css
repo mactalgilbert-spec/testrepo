@@ -1,0 +1,12 @@
+html{
+    scroll-behavior: smooth;
+    zoom: 100%;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-image: url('images/bg1.jpg'); /* Replace 'your-image-path.jpg' with the path to your image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; /* Prevents the background image from repeating */
+}

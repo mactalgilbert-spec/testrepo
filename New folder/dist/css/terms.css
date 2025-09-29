@@ -1,0 +1,308 @@
+@font-face{
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat/Montserrat-Regular.otf') format('opentype'); /* Adjust the path and file format accordingly */
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'MontserratBold';
+    src: url('../fonts/Montserrat/Montserrat-Bold.otf');
+    font-weight: 700;
+    font-style: normal;
+}
+
+.image-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 1000vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.text-overlay{
+    position: absolute;
+    left: 7%; /* Adjust as needed */
+    top: 18%;
+    transform: translateY(-50%);
+    color: white;
+    font-family: 'Montserrat';
+}
+
+.text-overlay h1{
+    font-family: 'MontserratBold';
+    font-size: 2.5em;
+}
+
+.text-overlay p{
+    position: absolute;
+    right: -299%; /* Position it at the right edge */
+    top: 90%; /* Align it with the top */
+    margin-top: 10px;
+}
+
+.text-overlay h3{
+    font-family: 'MontserratBold';
+    font-size: 1.2em;
+    position: absolute;
+    top: 250%;
+    right: 23%;
+}
+
+.text-overlay p.one{
+    position: absolute;
+    right: -328%; /* Position it at the right edge */
+    top: 230%; /* Align it with the top */
+    margin-top: 10px;
+}
+
+.alignone{
+    margin-left: -21%;
+}
+
+.text-overlay h3.Ticket{
+    font-family: 'MontserratBold';
+    font-size: 1.2em;
+    position: absolute;
+    top: 360%;
+    right: 30%;
+}
+
+.text-overlay p.two{
+    position: absolute;
+    right: -298%; /* Position it at the right edge */
+    top: 340%; /* Align it with the top */
+    margin-top: 10px;
+}
+
+.aligntwo{
+    margin-left: -19.8%;
+}
+
+.text-overlay h3.User{
+    font-family: 'MontserratBold';
+    font-size: 1.2em;
+    position: absolute;
+    top: 470%;
+    right: 43%;
+}
+
+.text-overlay p.three{
+    position: absolute;
+    right: -316%; /* Position it at the right edge */
+    top: 450%; /* Align it with the top */
+    margin-top: 10px;
+}
+
+.alignthree{
+    margin-left: -14.8%;
+}
+
+.text-overlay h3.Prohibited{
+    font-family: 'MontserratBold';
+    font-size: 1.2em;
+    position: absolute;
+    top: 580%;
+    right: -31%;
+}
+
+.text-overlay h3.Prohibited + ul {
+    position: absolute;
+    right: -180%; /* Adjusted position to align with h3 */
+    top: 610%; /* Adjusted position to align with h3 */
+}
+
+.text-overlay h3.Prohibited + ul li {
+    margin-top: 10px; /* Adjusted margin */
+    font-family: 'Montserrat'; /* Use the same font as the text */
+}
+
+.text-overlay h3.Intellectual{
+    font-family: 'MontserratBold';
+    font-size: 1.2em;
+    position: absolute;
+    top: 880%;
+    right: 23%;
+}
+
+.text-overlay p.five{
+    position: absolute;
+    right: -304%; /* Position it at the right edge */
+    top: 860%; /* Align it with the top */
+    margin-top: 10px;
+}
+
+.alignfive{
+    margin-left: -22.5%;
+}
+
+.normal{
+    font-family: 'Montserrat';
+}
+
+.highlight{
+    color: #9efe0b;
+}
+
+.bold{
+    font-family: 'MontserratBold';
+}
+
+.img-container{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 1000vh;
+}
+
+.img-container img{
+    max-width: 100%;
+    height: auto;
+}
+
+.sec-overlay {
+    position: absolute;
+    left: 18.8%; /* Adjust as needed */
+    top: 25%;
+    right: 30%;
+    transform: translateY(-50%);
+    color: white;
+    font-family: 'Montserrat';
+}
+
+.sec-overlay h3 {
+    font-family: 'MontserratBold';
+    font-size: 1.2em;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: -7%;
+}
+
+.sec-overlay p{
+    position: absolute;
+    left: 10%;
+    right: -50%; /* Position it at the right edge */
+    top: 100%; /* Align it with the top */
+    margin-top: -1.6%; 
+}
+
+.alignlimit{
+    margin-left: -21%;
+}
+
+.sec-overlay h3.Indemn {
+    font-family: 'MontserratBold';
+    font-size: 1.2em;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    margin-top: 13%;
+    left: -10.1%;
+}
+
+.sec-overlay p.Indemn{
+    position: absolute;
+    left: 4%;
+    right: -50%; /* Position it at the right edge */
+    top: 115%; /* Align it with the top */
+    margin-top: 11.4%;
+}
+
+.alignIndemn{
+    margin-left: -16%;
+}
+
+.sec-overlay h3.Changes{
+    font-family: 'MontserratBold';
+    font-size: 1.2em;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    margin-top: 26%;
+    left: -8.8%;
+}
+
+.sec-overlay p.Changes{
+    position: absolute;
+    left: 7%;
+    right: -50%; /* Position it at the right edge */
+    top: 115%; /* Align it with the top */
+    margin-top: 24.5%;
+}
+
+.alignChanges{
+    margin-left: -18.2%;
+}
+
+.sec-overlay h3.Law{
+    font-family: 'MontserratBold';
+    font-size: 1.2em;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    margin-top: 39.5%;
+    left: -10.8%;
+}
+
+.sec-overlay p.Law{
+    position: absolute;
+    left: 3%;
+    right: -50%; /* Position it at the right edge */
+    top: 115%; /* Align it with the top */
+    margin-top: 37.9%;
+}
+
+.alignLaw{
+    margin-left: -15%;
+}
+
+.sec-overlay h3.Contact{
+    font-family: 'MontserratBold';
+    font-size: 1.2em;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    margin-top: 52.9%;
+    left: -14%;
+}
+
+.sec-overlay p.Contact{
+    position: absolute;
+    left: -3%;
+    right: -50%; /* Position it at the right edge */
+    top: 115%; /* Align it with the top */
+    margin-top: 51.3%;
+}
+
+.light{
+    color: #9efe0b;
+}
+
+a{
+    text-decoration: none !important;
+    color: inherit !important;
+}
+
+.underline-hover {
+    position: relative;
+}
+
+.underline-hover::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0;
+    height: 2px;
+    padding: 3px;
+    background-color: #9efe0b; 
+    transition: width 0.5s background-color 0.5s;
+}
+
+.underline-hover:hover::after {
+    width: 100%;
+    background-color: #9efe0b;
+}
+

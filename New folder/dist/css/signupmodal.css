@@ -1,0 +1,44 @@
+#ModalSignup .modal-content{
+    background-image: url('../../view/img/signupbg.svg');
+    background-position: center;
+    color: white;
+}
+
+#ModalSignup .custom-btn {
+    border-radius: 10px;
+    background-color: #035E87;
+    border-color: #035E87;
+    color: #fff;
+  }
+  
+#ModalSignup .custom-btn:hover {
+    background-color: #02456a; 
+    border-color: #02456a;
+  }
+
+#ModalSignup .form-control{
+    background-color: rgba(255, 255, 255, 0.25);
+    border-radius: 10px ;
+    color: #FFFFFF;
+}
+
+#ModalSignup .form-control::placeholder{
+    color: #f0f0f0;
+}
+
+#ModalSignup .input-group-text{
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    color: white;
+}
+
+#ModalSignup .btn-close:hover {
+    color: #fff;
+    background-color: #dc3545; /* Red color */
+    border-color: #dc3545; /* Red color */
+}
+
+#ModalSignup .btn-close {
+    background-color: red; /* Darker shade of red */
+    border-color: red; /* Darker shade of red */
+}

@@ -1,0 +1,31 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../dist/fonts/Montserrat/Montserrat-Regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'MontserratBold';
+    src: url('../dist/fonts/Montserrat/Montserrat-Bold.otf');
+    font-weight: 700;
+    font-style: normal;
+}
+ 
+ .img-container{
+    font-family: 'Montserrat';
+    background: linear-gradient(135deg, #94b9ff, #000000);
+    background-size: cover;
+    background-position: center;
+}
+
+.table-responsive{
+    color: white;
+}
+.title{
+    color: white;
+}
+
+.bold{
+    font-family: 'MontserratBold';
+}

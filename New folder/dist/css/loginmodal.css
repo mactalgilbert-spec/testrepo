@@ -1,0 +1,43 @@
+#ModalForm .modal-content{
+    background-image: url('../../view/img/loginbg.svg');
+    background-size: cover;
+}
+
+#ModalForm .custom-btn {
+    border-radius: 10px;
+    background-color: #035E87;
+    border-color: #035E87;
+    color: #fff;
+  }
+  
+#ModalForm .custom-btn:hover {
+    background-color: #02456a; 
+    border-color: #02456a;
+  }
+
+#ModalForm .form-control{
+    background-color: rgba(255, 255, 255, 0.25);
+    border-radius: 10px ;
+    color: #FFFFFF;
+}
+
+#ModalForm .form-control::placeholder{
+    color: #f0f0f0;
+}
+
+#ModalForm .input-group-text{
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    color: white;
+}
+
+#ModalForm .btn-close:hover {
+    color: #fff;
+    background-color: #dc3545; /* Red color */
+    border-color: #dc3545; /* Red color */
+}
+
+#ModalForm .btn-close {
+    background-color: red; /* Darker shade of red */
+    border-color: red; /* Darker shade of red */
+}
